@@ -1,0 +1,22 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Env files
+.env
+
+# OS
+.DS_Store
+
+# Data / embeddings / vector DBs
+data/
+*.db
+*.sqlite
+
+# Logs
+*.log

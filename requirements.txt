@@ -1,0 +1,28 @@
+# Core Framework
+langchain==0.1.0
+langchain-community==0.0.10
+
+# LLM Integration
+ollama==0.1.6
+
+# Embeddings
+sentence-transformers==2.2.2
+
+# Vector Database
+chromadb
+
+# Document Processing
+pypdf==3.17.4
+pypdf2==3.0.1
+
+# API Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+
+# Utilities
+python-multipart==0.0.6
+python-dotenv==1.0.0
+
+# Optional but recommended
+numpy==1.24.3
